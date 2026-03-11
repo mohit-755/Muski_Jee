@@ -1,6 +1,8 @@
 document.addEventListener("DOMContentLoaded", function () {
   const yesButton = document.getElementById("yesButton");
   const noButton = document.getElementById("noButton");
+  const questiontxt = document.getElementById("questiontxt");
+
   const responseMessage = document.getElementById("responseMessage");
 
   const questions = [
@@ -33,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   noButton.addEventListener("click", function () {
-    noButton.innerText = questions[questionIndex];
+    questiontxt.innerText = questions[questionIndex];
     questionIndex = (questionIndex + 1) % questions.length;
   });
 });
